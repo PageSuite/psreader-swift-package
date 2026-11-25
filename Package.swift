@@ -1,10 +1,10 @@
-// swift-tools-version: 6.0
+// swift-tools-version: 6.4.2
 
 import PackageDescription
 
 let package = Package(
     name: "PSReaderSDK",
-    platforms: [.iOS(.v13)],
+    platforms: [.iOS(.v15)],
     products: [
         .library(name: "PSReaderSDK", targets: ["PSReaderSDK"])
     ],
@@ -17,8 +17,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "PSReaderBinary",
-            url: "https://pagesuite-builds.s3.eu-west-1.amazonaws.com/spm/psreader/26.8.0/PSReader.xcframework.zip",
-            checksum: "ba33264b07497ec9f756b61945731b189509c865f4584369a59173aea0412509"
+            url: "https://pagesuite-builds.s3.eu-west-1.amazonaws.com/spm/psreader/26.9.0/PSReader.xcframework.zip",
+            checksum: "c412a6a3be99745e224ddb607dc5328279d27948edc8da301bc84df51c3ce4f1"
         ),
         .target(
             name: "PSReaderSDK",
