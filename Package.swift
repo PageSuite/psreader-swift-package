@@ -17,8 +17,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "PSReaderBinary",
-            url: "https://pagesuite-builds.s3.eu-west-1.amazonaws.com/spm/psreader/26.10.0/PSReader.xcframework.zip",
-            checksum: "6020a68731c272b32db584aadda8265fdb086296d56cf1dbc4342baeb01fc08c"
+            url: "https://pagesuite-builds.s3.eu-west-1.amazonaws.com/spm/psreader/26.11.0/PSReader.xcframework.zip",
+            checksum: "f4076308b5da0cb7f6ea489ab35c0083544a37e7339fe39a764750663c4b4da4"
         ),
         .target(
             name: "PSReaderSDK",
